@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vite/
+
+*.log
+vite-preview.log
+
+# Local reference material and unused design exports
+*.mp4
+prompt for text animation.txt
+prompt for website.md
+trendy makeover brand colour pallette.pdf
+brand name.png
+frame 1.png
+last frame.png
+section 1 (hero ) INITIAL.png
+section 1 (hero ).png
+section 2 ref.png
+section 3.png
